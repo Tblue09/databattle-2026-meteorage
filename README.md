@@ -70,9 +70,3 @@ Cette approche permet :
 - Python (≥ 3.9)
 - Git
 
-### Installation
-Cloner le repository :
-
-```bash
-git clone https://github.com/BOHISSOU/DATA-CHALLENGE
-cd databattle-orage
